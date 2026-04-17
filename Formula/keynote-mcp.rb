@@ -1,8 +1,8 @@
 class KeynoteMcp < Formula
-  desc "MCP server for inserting 3D objects into Keynote via Accessibility APIs"
+  desc "MCP server for automating Keynote presentations via AppleScript and UI automation"
   homepage "https://github.com/Sablesync/Keynote-mcp"
-  url "https://github.com/Sablesync/Keynote-mcp/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "46bc71322cb6e18b6d12f899bff8f18cd4b272049299c5c4048421f42215645b"
+  url "https://github.com/Sablesync/Keynote-mcp/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "631713cf7a69985af775887b3590a3e402129a1e4aeb3eeaad7fc3480d6d0111"
   license "MIT"
 
   depends_on :macos
